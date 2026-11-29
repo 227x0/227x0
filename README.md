@@ -14,7 +14,7 @@
 
 Computer Engineering graduate (**Professional Junior Bachelor**) moving into **cybersecurity**.
 I learn by running a home SOC lab that mirrors a real L1 desk: SIEM, EDR, network IDS,
-ticketing — and by attacking it myself from Kali.
+ticketing, and by attacking it myself from Kali.
 
 ## What I practice (hands-on, documented)
 
@@ -26,7 +26,7 @@ ticketing — and by attacking it myself from Kali.
 
 ## Featured projects
 
-### [soc-practice](https://github.com/227x0/soc-practice) — SOC cases from the home lab
+### [soc-practice](https://github.com/227x0/soc-practice): SOC cases from the home lab
 
 | Case | Topic |
 |---|---|
@@ -37,7 +37,7 @@ ticketing — and by attacking it myself from Kali.
 | [05](https://github.com/227x0/soc-practice/tree/master/cases/05-post-exploitation-hunt) | Post-exploitation hunt: auditd telemetry, SSH session timeline, persistence check |
 | [06](https://github.com/227x0/soc-practice/tree/master/cases/06-honeypot-weak-password) | Honeypot: rooted in 3h28m by two Kinsing botnets — full timeline, malware analysis, live samples |
 
-### [soc-lab](https://github.com/227x0/soc-lab) — the infrastructure
+### [soc-lab](https://github.com/227x0/soc-lab): the infrastructure
 
 Network design, detection pipeline, L1 operations (runbooks, incident register,
 shift handover), ops runbook with real failure postmortems.
