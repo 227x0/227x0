@@ -4,7 +4,7 @@
 
 ![Focus](https://img.shields.io/badge/Focus-SOC%20L1%2FL2-0f3460)
 ![Location](https://img.shields.io/badge/Ostrava%2C%20CZ-1a1a2e)
-![Cases](https://img.shields.io/badge/SOC%20cases-5%20published-e94560)
+![Cases](https://img.shields.io/badge/SOC%20cases-6%20published-e94560)
 
 ![Stack](https://img.shields.io/badge/Wazuh%20SIEM-4.14-blue)
 ![Suricata](https://img.shields.io/badge/Suricata-IDS-red)
@@ -35,6 +35,7 @@ ticketing — and by attacking it myself from Kali.
 | [03](https://github.com/227x0/soc-practice/tree/master/cases/03-lab-upgrade-arsenal-telemetry) | Lab upgrade: PD attack stack, auditd telemetry, custom Wazuh rules |
 | [04](https://github.com/227x0/soc-practice/tree/master/cases/04-dns-exfiltration-hunting) | DNS exfiltration hunting: 0 alerts, found in archives, full triage |
 | [05](https://github.com/227x0/soc-practice/tree/master/cases/05-post-exploitation-hunt) | Post-exploitation hunt: auditd telemetry, SSH session timeline, persistence check |
+| [06](https://github.com/227x0/soc-practice/tree/master/cases/06-honeypot-weak-password) | Honeypot: rooted in 3h28m by two Kinsing botnets — full timeline, malware analysis, live samples |
 
 ### [soc-lab](https://github.com/227x0/soc-lab) — the infrastructure
 
